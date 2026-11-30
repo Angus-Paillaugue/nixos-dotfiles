@@ -20,6 +20,7 @@
   home.packages = with pkgs; [
     prismlauncher
     vlc
+    heroic
   ];
 
   programs.home-manager.enable = true;

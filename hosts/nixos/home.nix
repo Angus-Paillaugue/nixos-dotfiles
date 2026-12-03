@@ -19,7 +19,7 @@
   zed.enable = true;
   kitty.enable = true;
   gh.enable = true;
-  serpantium.enable = true;
+  noctalia.enable = true;
   hyprland.enable = true;
   update.enable = true;
   syncthing.enable = true;

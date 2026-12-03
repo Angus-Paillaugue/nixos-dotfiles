@@ -52,10 +52,7 @@
     };
   };
 
-  greeter.noctalia = {
-    enable = true;
-    passwordless-sync-users = [ "angus" ];
-  };
+  greeter.gdm.enable = true;
 
   system.stateVersion = "25.11";
 }

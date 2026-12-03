@@ -1,5 +1,4 @@
 local mainMod = "SUPER"
-local ipc = "noctalia msg "
 
 local function workspace_in_group(i)
   local curr = hl.get_active_workspace().id
@@ -7,22 +6,8 @@ local function workspace_in_group(i)
   return math.floor((curr - 1) / workspaceGroupSize) * workspaceGroupSize + i
 end
 
-hl.bind(mainMod .. "+ SUPER_L", hl.dsp.exec_cmd(ipc .. "panel-toggle launcher"), { release = true })
-hl.bind(mainMod .. "+ comma", hl.dsp.exec_cmd(ipc .. "settings-toggle"))
-hl.bind(mainMod .. "+ I", hl.dsp.exec_cmd(ipc .. "settings-toggle"))
-
--- Media keys
-hl.bind("XF86AudioRaiseVolume", hl.dsp.exec_cmd(ipc .. "volume-up"))
-hl.bind("XF86AudioLowerVolume", hl.dsp.exec_cmd(ipc .. "volume-down"))
-hl.bind("XF86AudioMute", hl.dsp.exec_cmd(ipc .. "volume-mute"))
-hl.bind("XF86MonBrightnessUp", hl.dsp.exec_cmd(ipc .. "brightness-up"))
-hl.bind("XF86MonBrightnessDown", hl.dsp.exec_cmd(ipc .. "brightness-down"))
-
 -- Window layout
 hl.bind(mainMod .. "+ J", hl.dsp.layout("togglesplit"))
-
--- Lock session
-hl.bind(mainMod .. "+L", hl.dsp.exec_cmd(ipc .. "session lock"))
 
 -- Close window
 hl.bind("ALT + F4", function()
@@ -144,12 +129,6 @@ hl.bind(mainMod .. "+ F1", hl.dsp.window.float({ action = "toggle" }))
 -- Special workspace
 hl.bind(mainMod .. "+ ALT + S", hl.dsp.window.move({ workspace = "special:special", follow = false }))
 hl.bind("CTRL + SUPER + S", hl.dsp.workspace.toggle_special("special"))
-
--- Clipboard history
-hl.bind(mainMod .. "+ V", hl.dsp.exec_cmd(ipc .. "panel-toggle clipboard"))
-
--- Screenshot
-hl.bind("Print", hl.dsp.exec_cmd(ipc .. "screenshot-region"))
 
 --##! Apps
 hl.bind(mainMod .. "+ T", hl.dsp.exec_cmd("kitty -1"))

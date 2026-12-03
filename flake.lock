@@ -138,6 +138,22 @@
     },
     "nixpkgs_4": {
       "locked": {
+        "lastModified": 1796087880,
+        "narHash": "sha256-P2MPChVGraSc3Lt8RCUpTwu07reSinLxqmVV/rzq2io=",
+        "owner": "nixos",
+        "repo": "nixpkgs",
+        "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nixos",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs_5": {
+      "locked": {
         "lastModified": 1792116957,
         "narHash": "sha256-EjZqHKObBfIOeHZnMRVV87HB3pPq/WBkmRJWyFxmZu8=",
         "owner": "NixOS",
@@ -152,7 +168,7 @@
         "type": "github"
       }
     },
-    "nixpkgs_5": {
+    "nixpkgs_6": {
       "locked": {
         "lastModified": 1790149054,
         "narHash": "sha256-FfjXg6mAzKQBCY+7V9keGWOXG4DV2Eym/qA987lFl8A=",
@@ -215,14 +231,67 @@
         "nixpkgs-unstable": "nixpkgs-unstable",
         "noctalia": "noctalia",
         "noctalia-greeter": "noctalia-greeter",
+        "serpantinum": "serpantinum",
         "sops-nix": "sops-nix",
         "treefmt-nix": "treefmt-nix",
         "zen-browser": "zen-browser"
       }
     },
+    "serpantinum": {
+      "inputs": {
+        "nixpkgs": "nixpkgs_4",
+        "serpantinum-wallpapers": "serpantinum-wallpapers",
+        "ski": "ski"
+      },
+      "locked": {
+        "lastModified": 1796316850,
+        "narHash": "sha256-diry/yANnr+Eg+0en6sCud1b74I4JH3wEen+k6DeS/0=",
+        "owner": "ilyamiro",
+        "repo": "serpantinum",
+        "rev": "838617d5f445b1f65085bf454ad56fba4c5bbeca",
+        "type": "github"
+      },
+      "original": {
+        "owner": "ilyamiro",
+        "repo": "serpantinum",
+        "type": "github"
+      }
+    },
+    "serpantinum-wallpapers": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1796031860,
+        "narHash": "sha256-wnPo9NQxpLG1ZzTmNhD+GMwW7TYjhxspeCjVtKUQPK0=",
+        "owner": "ilyamiro",
+        "repo": "shell-wallpapers",
+        "rev": "ba8e03a6b556550f6261c09590435a0b84182d63",
+        "type": "github"
+      },
+      "original": {
+        "owner": "ilyamiro",
+        "repo": "shell-wallpapers",
+        "type": "github"
+      }
+    },
+    "ski": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1796166848,
+        "narHash": "sha256-2O0Zwu2XaeQM7T07jDuoN9VohJSY1Gin5/FTCyKCNGo=",
+        "owner": "ilyamiro",
+        "repo": "Ski",
+        "rev": "f4dfa071d295d5123bfdd0f91cc3ea20b90aad6e",
+        "type": "github"
+      },
+      "original": {
+        "owner": "ilyamiro",
+        "repo": "Ski",
+        "type": "github"
+      }
+    },
     "sops-nix": {
       "inputs": {
-        "nixpkgs": "nixpkgs_4"
+        "nixpkgs": "nixpkgs_5"
       },
       "locked": {
         "lastModified": 1796279534,
@@ -255,7 +324,7 @@
     },
     "treefmt-nix": {
       "inputs": {
-        "nixpkgs": "nixpkgs_5"
+        "nixpkgs": "nixpkgs_6"
       },
       "locked": {
         "lastModified": 1796276933,

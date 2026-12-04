@@ -1,0 +1,55 @@
+{
+  pkgs,
+  userSettings,
+  keybindings,
+  commonExtensions,
+}:
+{
+  inherit userSettings keybindings;
+  extensions =
+    commonExtensions
+    ++ (with pkgs.vscode-extensions; [
+      astro-build.astro-vscode
+      bradlc.vscode-tailwindcss
+      bierner.comment-tagged-templates
+      christian-kohler.npm-intellisense
+      christian-kohler.path-intellisense
+      cweijan.dbclient-jdbc
+      dbaeumer.vscode-eslint
+      denoland.vscode-deno
+      eamodio.gitlens
+      ecmel.vscode-html-css
+      firefox-devtools.vscode-firefox-debug
+      formulahendry.auto-close-tag
+      formulahendry.auto-rename-tag
+      formulahendry.code-runner
+      grapecity.gc-excelviewer
+      kamikillerto.vscode-colorize
+      lokalise.i18n-ally
+      meganrogge.template-string-converter
+      mikestead.dotenv
+      ms-azuretools.vscode-containers
+      ms-azuretools.vscode-docker
+      ms-toolsai.jupyter
+      ms-toolsai.jupyter-keymap
+      ms-toolsai.jupyter-renderers
+      ms-toolsai.vscode-jupyter-cell-tags
+      ms-toolsai.vscode-jupyter-slideshow
+      ms-vscode-remote.remote-containers
+      ms-vscode-remote.remote-ssh
+      ms-vscode-remote.remote-ssh-edit
+      ms-vscode-remote.vscode-remote-extensionpack
+      ms-vscode.live-server
+      ms-vscode.remote-explorer
+      nhoizey.gremlins
+      pranaygp.vscode-css-peek
+      redhat.vscode-xml
+      stylelint.vscode-stylelint
+      svelte.svelte-vscode
+      tekumara.typos-vscode
+      vincaslt.highlight-matching-tag
+      vitest.explorer
+      wix.vscode-import-cost
+      yoavbls.pretty-ts-errors
+    ]);
+}

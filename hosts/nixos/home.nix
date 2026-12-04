@@ -16,6 +16,7 @@
 
   # Modules
   zen.enable = true;
+  vscodium.enable = true;
   zed.enable = true;
   kitty.enable = true;
   gh.enable = true;

@@ -20,7 +20,6 @@ hl.bind(mainMod .. "+ V", hl.dsp.exec_cmd("noctalia msg panel-toggle clipboard")
 -- Screenshot
 hl.bind("Print", hl.dsp.exec_cmd("noctalia msg screenshot-region"))
 
-
 -- Rules
 hl.window_rule({
   match = { class = "dev.noctalia.Noctalia" },

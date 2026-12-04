@@ -39,7 +39,10 @@
         ${builtins.readFile ./rules.lua}
         require("monitors")
 
-        ${lib.optionalString config.noctalia.enable "require(\"noctalia\").apply_theme()\n" + builtins.readFile ../noctalia/hyprland.lua}
+        ${
+          lib.optionalString config.noctalia.enable "require(\"noctalia\").apply_theme()\n"
+          + builtins.readFile ../noctalia/hyprland.lua
+        }
 
         ${lib.optionalString config.serpantium.enable builtins.readFile ../serpantium/hyprland.lua}
       '';

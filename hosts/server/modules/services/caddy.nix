@@ -22,51 +22,171 @@ let
     };
 
   runningServices = map mkService [
-    { name = "adguard"; port = 8081; }
+    {
+      name = "adguard";
+      port = 8081;
+    }
     {
       name = "ha";
       host = "192.168.0.2";
       port = 8123;
     }
-    { name = "wikipedia"; port = 8102; }
-    { name = "homepage"; port = 8088; }
-    { name = "search"; port = 8089; }
-    { name = "navidrome"; port = 4533; }
-    { name = "jackett"; port = 8093; }
-    { name = "prowlarr"; port = 8096; }
-    { name = "jellyfin"; port = 8080; }
-    { name = "ntfy"; port = 8079; }
-    { name = "watcharr"; port = 8099; }
-    { name = "bazarr"; port = 8092; }
-    { name = "sonarr"; port = 8090; }
-    { name = "jellyseer"; port = 8094; }
-    { name = "transmission"; port = 9091; }
-    { name = "my-speed"; port = 5216; }
-    { name = "paperless"; port = 8104; }
-    { name = "vaultwarden"; port = 8000; }
-    { name = "immich"; port = 8082; }
-    { name = "radarr"; port = 8091; }
-    { name = "grafana"; port = 8105; }
-    { name = "prometheus"; port = 9090; }
-    { name = "radicale"; port = 5233; }
-    { name = "tisseo"; port = 9106; }
-    { name = "open-webui"; port = 8095; }
-    { name = "ollama"; port = 11434; }
-    { name = "auth"; port = 9000; }
-    { name = "calendar"; port = 4173; }
-    { name = "reitti"; port = 8103; }
-    { name = "chart-db"; port = 8001; }
-    { name = "gitea"; port = 4323; }
-    { name = "gitea-mirror"; port = 4321; }
-    { name = "dockge"; port = 5001; }
-    { name = "kurrier"; port = 3003; }
-    { name = "obsidian"; port = 5984; }
-    { name = "dine-map"; port = 8085; }
-    { name = "jellyfin-theme"; port = 8002; }
-    { name = "media-tracker"; port = 8108; }
-    { name = "syncthing"; port = 8384; }
-    { name = "aurral"; port = 3001; }
-    { name = "mylists"; port = 10300; }
+    {
+      name = "wikipedia";
+      port = 8102;
+    }
+    {
+      name = "homepage";
+      port = 8088;
+    }
+    {
+      name = "search";
+      port = 8089;
+    }
+    {
+      name = "navidrome";
+      port = 4533;
+    }
+    {
+      name = "jackett";
+      port = 8093;
+    }
+    {
+      name = "prowlarr";
+      port = 8096;
+    }
+    {
+      name = "jellyfin";
+      port = 8080;
+    }
+    {
+      name = "ntfy";
+      port = 8079;
+    }
+    {
+      name = "watcharr";
+      port = 8099;
+    }
+    {
+      name = "bazarr";
+      port = 8092;
+    }
+    {
+      name = "sonarr";
+      port = 8090;
+    }
+    {
+      name = "jellyseer";
+      port = 8094;
+    }
+    {
+      name = "transmission";
+      port = 9091;
+    }
+    {
+      name = "my-speed";
+      port = 5216;
+    }
+    {
+      name = "paperless";
+      port = 8104;
+    }
+    {
+      name = "vaultwarden";
+      port = 8000;
+    }
+    {
+      name = "immich";
+      port = 8082;
+    }
+    {
+      name = "radarr";
+      port = 8091;
+    }
+    {
+      name = "grafana";
+      port = 8105;
+    }
+    {
+      name = "prometheus";
+      port = 9090;
+    }
+    {
+      name = "radicale";
+      port = 5233;
+    }
+    {
+      name = "tisseo";
+      port = 9106;
+    }
+    {
+      name = "open-webui";
+      port = 8095;
+    }
+    {
+      name = "ollama";
+      port = 11434;
+    }
+    {
+      name = "auth";
+      port = 9000;
+    }
+    {
+      name = "calendar";
+      port = 4173;
+    }
+    {
+      name = "reitti";
+      port = 8103;
+    }
+    {
+      name = "chart-db";
+      port = 8001;
+    }
+    {
+      name = "gitea";
+      port = 4323;
+    }
+    {
+      name = "gitea-mirror";
+      port = 4321;
+    }
+    {
+      name = "dockge";
+      port = 5001;
+    }
+    {
+      name = "kurrier";
+      port = 3003;
+    }
+    {
+      name = "obsidian";
+      port = 5984;
+    }
+    {
+      name = "dine-map";
+      port = 8085;
+    }
+    {
+      name = "jellyfin-theme";
+      port = 8002;
+    }
+    {
+      name = "media-tracker";
+      port = 8108;
+    }
+    {
+      name = "syncthing";
+      port = 8384;
+    }
+    {
+      name = "aurral";
+      port = 3001;
+    }
+    {
+      name = "mylists";
+      port = 10300;
+    }
     {
       name = "sunshine";
       proto = "https";
@@ -85,9 +205,7 @@ let
         dns cloudflare {env.CF_API_TOKEN}
       }
 
-      reverse_proxy ${service.downstream}${
-        lib.optionalString (service.extraConfig != "") " {\n${service.extraConfig}\n}"
-      }
+      reverse_proxy ${service.downstream}${lib.optionalString (service.extraConfig != "") " {\n${service.extraConfig}\n}"}
     '';
   };
 in
@@ -121,8 +239,7 @@ in
     '';
   };
 
-  systemd.services.caddy.serviceConfig.EnvironmentFile =
-    config.sops.templates."caddy-cloudflare.env".path;
+  systemd.services.caddy.serviceConfig.EnvironmentFile = config.sops.templates."caddy-cloudflare.env".path;
 
   networking.firewall = {
     allowedTCPPorts = [

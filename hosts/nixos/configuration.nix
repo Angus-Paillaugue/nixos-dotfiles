@@ -52,7 +52,7 @@
     };
   };
 
-  greeter.gdm.enable = true;
+  greeter.noctalia.enable = true;
 
   system.stateVersion = "25.11";
 }

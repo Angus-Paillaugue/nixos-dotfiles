@@ -38,12 +38,10 @@
         ${builtins.readFile ./keybinds.lua}
         ${builtins.readFile ./rules.lua}
         require("monitors")
-        ${
-          if config.noctalia.enable then
-            "require(\"noctalia\").apply_theme()\n" + builtins.readFile ../noctalia/hyprland.lua
-          else
-            (if config.serpantium.enable then builtins.readFile ../serpantium/hyprland.lua else "")
-        }
+
+        ${lib.optionalString config.noctalia.enable "require(\"noctalia\").apply_theme()\n" + builtins.readFile ../noctalia/hyprland.lua}
+
+        ${lib.optionalString config.serpantium.enable builtins.readFile ../serpantium/hyprland.lua}
       '';
     };
   };

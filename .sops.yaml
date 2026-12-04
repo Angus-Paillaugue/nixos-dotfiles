@@ -1,8 +1,10 @@
 keys:
   - &angus age1avjeyd5ppwv96ks3vfq0xyf6kpshaz5ekqx3cls6pzwj68p2ngcq5qmtt0
+  - &server age122uvjmnwpp8df278tlakdkf6trartf8k3paq53ckfytfj2lypqdqgmsyx4 
 
 creation_rules:
   - path_regex: secrets/.*\.yaml$
     key_groups:
       - age:
           - *angus
+          - *server 

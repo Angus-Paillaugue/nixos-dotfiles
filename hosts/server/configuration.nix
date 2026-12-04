@@ -12,6 +12,7 @@ in
     ./hardware-configuration.nix
     ../../modules/nixos
     ./modules/nixos
+    ./modules/services
   ];
 
   boot = {

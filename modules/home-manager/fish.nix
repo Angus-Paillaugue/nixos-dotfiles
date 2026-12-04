@@ -18,7 +18,7 @@
       enable = true;
       shellInit = /* fish */ ''
         set fish_greeting;
-        ${if config.starship.enable then "${lib.getExe pkgs.starship} init fish | source" else ""}
+        ${lib.optionalString config.starship.enable "${lib.getExe pkgs.starship} init fish | source"}
 
         function ls
           ${lib.getExe pkgs.eza} --icons --group-directories-first --color=always --classify auto $argv
@@ -30,7 +30,7 @@
           ${lib.getExe pkgs.eza} -la --icons --group-directories-first --color=always --git $argv
         end
         function cat
-          ${lib.getExe pkgs.bat} --color always ${if config.noctalia.enable then "--theme=\"noctalia\"" else ""} $argv
+          ${lib.getExe pkgs.bat} --color always ${lib.optionalString config.noctalia.enable "--theme=\"noctalia\""} $argv
         end
       '';
       shellAliases = {

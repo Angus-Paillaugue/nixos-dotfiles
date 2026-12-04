@@ -27,7 +27,7 @@ source = "wallpaper" # builtin | wallpaper | community
 # builtin = "Noctalia"              # Ayu | Catppuccin | Dracula | Eldritch | Gruvbox |
 # Kanagawa | Noctalia | Nord | Rosé Pine | Tokyo-Night
 # community_palette = "Noctalia"    # fetched from api.noctalia.dev, cached locally
-wallpaper_scheme = "m3-content" # m3-tonal-spot | m3-content | m3-fruit-salad |
+wallpaper_scheme = "m3-tonal-spot" # m3-tonal-spot | m3-content | m3-fruit-salad |
 # m3-rainbow | m3-monochrome | vibrant | faithful |
 # dysfunctional | muted
 pure_black_dark = false # anchor dark surfaces to true black (OLED); applies to
@@ -603,5 +603,18 @@ color = "#f8e45c"
 calendars = ["contact_birthdays-2025-09-09"]
 
 [theme.templates.user.zed]
-input_path = "$XDG_CONFIG_HOME/home-manager/modules/noctalia/templates/zed.json"
+input_path = "$XDG_CONFIG_HOME/home-manager/modules/home-manager/noctalia/templates/zed.json"
 output_path = "$XDG_CONFIG_HOME/zed/themes/noctalia.json"
+
+[theme.templates.user.vscode_code]
+input_path = "$XDG_CONFIG_HOME/home-manager/modules/home-manager/noctalia/templates/vscode.json"
+output_path = "~/.vscode/extensions/noctalia.noctaliatheme-0.0.5/themes/NoctaliaTheme-color-theme.json"
+requires_path = "~/.vscode"
+
+[theme.templates.user.vscode_codium]
+input_path = "$XDG_CONFIG_HOME/home-manager/modules/home-manager/noctalia/templates/vscode.json"
+output_path = [
+	"~/.vscode-oss/extensions/noctalia.noctaliatheme-0.0.5-universal/themes/NoctaliaTheme-color-theme.json",
+	"~/.vscode-oss/extensions/noctalia.noctaliatheme-0.0.5/themes/NoctaliaTheme-color-theme.json",
+]
+requires_path = "~/.vscode-oss"

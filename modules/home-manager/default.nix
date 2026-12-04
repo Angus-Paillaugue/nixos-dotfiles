@@ -1,6 +1,8 @@
 { lib, ... }: {
   imports = lib.myLib.listNixRecursively {
     source = ./.;
-    omit = [ ./default.nix ];
+    omit = [
+      ./default.nix
+    ];
   };
 }

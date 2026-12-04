@@ -27,7 +27,7 @@
     programs = {
       vscode = lib.mkIf (config.vscode.flavor == "vscode") {
         enable = true;
-        package = pkgs.vscode.fhs;
+        package = pkgs.vscode;
         mutableExtensionsDir = true;
       };
       vscodium = lib.mkIf (config.vscode.flavor == "vscodium") {

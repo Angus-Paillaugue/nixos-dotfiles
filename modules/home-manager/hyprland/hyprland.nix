@@ -44,7 +44,7 @@
           + builtins.readFile ../noctalia/hyprland.lua
         }
 
-        ${lib.optionalString config.serpantium.enable builtins.readFile ../serpantium/hyprland.lua}
+        ${lib.optionalString config.serpantium.enable (builtins.readFile ../serpantium/hyprland.lua)}
       '';
     };
   };

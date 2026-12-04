@@ -1,5 +1,4 @@
 {
-  pkgs,
   lib,
   config,
   ...
@@ -14,10 +13,6 @@
   };
 
   config = lib.mkIf config.zed.enable {
-    home.packages = with pkgs; [
-      zed-editor
-    ];
-
     programs.zed-editor = {
       enable = true;
       defaultEditor = true;

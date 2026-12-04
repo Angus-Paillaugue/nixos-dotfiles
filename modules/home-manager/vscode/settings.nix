@@ -306,7 +306,7 @@ let
     "markdown.extension.tableFormatter.normalizeIndentation" = true;
     "terminal.integrated.stickyScroll.enabled" = false;
     "editor.fontSize" = 16;
-    "terminal.integrated.sendKeybindingsToShell" = true;
+    "terminal.integrated.sendKeybindingsToShell" = false;
     "github.copilot.nextEditSuggestions.enabled" = false;
     "[shellscript]" = {
       "editor.defaultFormatter" = "mads-hartmann.bash-ide-vscode";

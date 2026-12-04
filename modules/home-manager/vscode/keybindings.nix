@@ -15,14 +15,14 @@ let
       command = "cursorLineStart";
     }
     {
-      key = "ctrl+v";
+      key = "ctrl+shift+v";
       command = "workbench.action.terminal.paste";
-      when = "terminalFocus && terminalHasBeenCreated || terminalFocus && terminalProcessSupported";
+      when = "terminalFocus";
     }
     {
-      key = "ctrl+shift+v";
-      command = "-workbench.action.terminal.paste";
-      when = "terminalFocus && terminalHasBeenCreated || terminalFocus && terminalProcessSupported";
+      key = "ctrl+shift+c";
+      command = "workbench.action.terminal.copySelection";
+      when = "terminalFocus";
     }
     {
       key = "ctrl+t";
@@ -35,11 +35,6 @@ let
     {
       key = "ctrl+alt+x";
       command = "highlight-matching-tag.selectPair";
-    }
-    {
-      key = "ctrl+l";
-      command = "-workbench.action.chat.newChat";
-      when = "chatIsEnabled && inChat && chatLocation == 'panel'";
     }
     {
       key = "ctrl+left";

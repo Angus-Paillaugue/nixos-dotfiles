@@ -15,6 +15,7 @@
 
   # Modules
   fastfetch.enable = true;
+  kitty.enable = true; # I do not use kitty ON the server but when I ssh into it, it needs to be installed for terminfo to be present to the target
   starship.enable = true;
   gh.enable = true;
 

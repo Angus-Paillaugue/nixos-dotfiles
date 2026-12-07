@@ -4,7 +4,7 @@
   config,
   ...
 }:
-let 
+let
   extensions = with pkgs.vscode-extensions; [
     aaron-bond.better-comments
     bierner.github-markdown-preview
@@ -97,7 +97,7 @@ let
       };
     })
   ];
-  in
+in
 {
   config = lib.mkIf config.vscode.enable {
     programs = {

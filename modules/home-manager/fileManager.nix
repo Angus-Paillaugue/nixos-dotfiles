@@ -1,24 +1,26 @@
 {
-  pkgs,
-  inputs,
   lib,
   config,
+  inputs,
+  pkgs,
   ...
 }:
 {
   imports = [ inputs.luciole.homeModules.default ];
 
-  # Require services.gvfs to be enabled (nixos module) for Luciole to work properly.
   options = {
-    luciole.enable = lib.mkOption {
-      type = lib.types.bool;
-      default = false;
-      description = "Enable Luciole file manager";
+    file_manager = lib.mkOption {
+      type = lib.types.enum [
+        "nautilus"
+        "luciole"
+      ];
+      default = "nautilus";
+      description = "Which file manager to use. Luciole requires services.gvfs to be enabled (nixos module) for it to work properly.";
     };
   };
 
-  config = lib.mkIf config.luciole.enable {
-    programs.luciole = {
+  config = {
+    programs.luciole = lib.mkIf (config.file_manager == "luciole") {
       enable = true;
       settings = {
         browser = {
@@ -32,8 +34,7 @@
         };
       };
     };
-
-    xdg.portal = {
+    xdg.portal = lib.mkIf (config.file_manager == "luciole") {
       extraPortals = [
         inputs.luciole.packages.${pkgs.stdenv.hostPlatform.system}.default
       ];
@@ -48,5 +49,10 @@
         ];
       };
     };
+
+    home.packages = with pkgs; lib.mkIf (config.file_manager == "nautilus") [
+      nautilus
+    ];
   };
+
 }

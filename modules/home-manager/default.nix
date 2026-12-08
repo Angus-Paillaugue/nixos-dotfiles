@@ -3,6 +3,8 @@
     source = ./.;
     omit = [
       ./default.nix
+      ./fileManager/luciole.nix
+      ./fileManager/nautilus.nix
     ];
   };
 }

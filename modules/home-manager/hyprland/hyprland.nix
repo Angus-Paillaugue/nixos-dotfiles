@@ -33,10 +33,24 @@
       settings = { };
 
       extraConfig = /* lua */ ''
+        local code_editor = "${
+          if config.vscode.enable then
+            if config.vscode.flavor == "vscode" then
+              "${pkgs.vscode}/bin/code"
+            else
+              "${pkgs.unstablePkgs.vscodium.fhs}/bin/code"
+          else if config.zed.enable then
+            "${pkgs.zed-editor}/bin/zed"
+          else
+            "code"
+        }"
+        local file_manager = "${if config.file_manager == "luciole" then "luciole" else "nautilus"}"
+
+        ${builtins.readFile ./keybinds.lua}
         ${builtins.readFile ./execs.lua}
         ${builtins.readFile ./general.lua}
-        ${builtins.readFile ./keybinds.lua}
         ${builtins.readFile ./rules.lua}
+
         require("monitors")
 
         ${

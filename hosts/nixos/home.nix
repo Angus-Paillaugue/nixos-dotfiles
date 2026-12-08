@@ -25,7 +25,7 @@
   kitty.enable = true;
   gh.enable = true;
   noctalia.enable = true;
-  luciole.enable = true;
+  file_manager = "luciole";
   hyprland.enable = true;
   update.enable = true;
   syncthing.enable = true;

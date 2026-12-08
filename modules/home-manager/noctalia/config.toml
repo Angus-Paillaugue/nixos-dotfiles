@@ -421,10 +421,10 @@ show_label = false
 hide_when_no_unread = true
 
 
-# ____  _          _ _
+#  ____  _          _ _
 # / ___|| |__   ___| | |
 # \___ \| '_ \ / _ \ | |
-# ___) | | | |  __/ | |
+#  ___) | | | |  __/ | |
 # |____/|_| |_|\___|_|_|
 
 [shell]
@@ -528,7 +528,10 @@ save_to_file = true                  # write captures to the output directory
 directory = "~/Pictures/Screenshots" # output folder; empty = XDG_PICTURES_DIR or ~/Pictures
 filename_pattern = ""                # empty = screenshot_%Y%m%d_%H%M%S
 format = "png"                       # saved file format (png/jpeg/webp/jxl)
+append_mode_suffix = false           # Append -region, -annotated, -window or -desktop to the name
 quality = 90                         # 1-100 for jpeg/webp/jxl; 100 = lossless webp/jxl
+pipe_to_command = false              # pipe the PNG to a shell command on stdin
+pipe_command = ""                    # annotator/uploader, e.g. "swappy -f -" or "satty -f -"
 copy_to_clipboard = true             # also place the PNG on the clipboard
 freeze_screen = true                 # freeze the desktop before region selection
 confirm_region = false               # confirm region captures with Enter or Space
@@ -541,11 +544,6 @@ show_region_dimensions = true        # show dimensions tooltip while resizing/mo
 show_cursor = false                  # include the mouse pointer in captures
 annotate = false                     # open the annotator before saving or copying
 skip_annotate_on_copy_save = false   # region overlay Copy/Save deliver without the annotator
-close_on_copy = true                 # close the annotation editor after a successful Copy
-close_on_save = true                 # close the annotation editor after a successful Save
-copy_on_close = false                # Closing the editor copies the annotated image first
-pipe_to_command = false              # pipe the PNG to a shell command on stdin
-pipe_command = ""                    # annotator/uploader, e.g. "swappy -f -" or "satty -f -"
 
 [shell.greeter_sync]
 auto_sync = true
@@ -601,6 +599,8 @@ type = "caldav"
 username = "angus"
 color = "#f8e45c"
 calendars = ["contact_birthdays-2025-09-09"]
+
+
 
 [theme.templates.user.zed]
 input_path = "$XDG_CONFIG_HOME/home-manager/modules/home-manager/noctalia/templates/zed.json"

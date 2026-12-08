@@ -189,11 +189,11 @@
         "nixpkgs": "nixpkgs_3"
       },
       "locked": {
-        "lastModified": 1796681913,
-        "narHash": "sha256-dT15IiYark2/EpcrdohKNI6xn6/ApwqynY4iHlovSfA=",
+        "lastModified": 1796736917,
+        "narHash": "sha256-cYii5OGvs1KscSM72T1zr0BuTxSM6OyaRiGtIzCTwxs=",
         "owner": "noctalia-dev",
         "repo": "noctalia",
-        "rev": "56f469ca22ce56bea9fae688f04f669c192422d5",
+        "rev": "e0a4374110154eda3c0d012f70a4e375f0f33a27",
         "type": "github"
       },
       "original": {
@@ -244,11 +244,11 @@
         "ski": "ski"
       },
       "locked": {
-        "lastModified": 1796680119,
-        "narHash": "sha256-6hZSSiLGvkRwPqJ7oKQxLmaYV1pgdVuv111KnWl86xA=",
+        "lastModified": 1796725433,
+        "narHash": "sha256-Ez4vBbroS+ltLnf9Th5d/Kdj9EED9fwkNblPuEjoFow=",
         "owner": "ilyamiro",
         "repo": "serpantinum",
-        "rev": "e7adee4bdf887e59cf04ce52105ea9d63f5d78a1",
+        "rev": "08a5d4248afe21bcc1f396875ff7e2df4073f096",
         "type": "github"
       },
       "original": {
@@ -350,11 +350,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796646410,
-        "narHash": "sha256-QhWB7NEePvmSVMjOca6+cJ2uPwyeornal205URIovYI=",
+        "lastModified": 1796738409,
+        "narHash": "sha256-W2EdTtRl2lGcjJMpoeQt/pKBxAChXE6fsBy/qGQzibE=",
         "owner": "0xc000022070",
         "repo": "zen-browser-flake",
-        "rev": "10dbd3781f1b91e97444e0483947843763ca8e39",
+        "rev": "e1811ea54ee4669df8333b48b3c5f147e981833c",
         "type": "github"
       },
       "original": {

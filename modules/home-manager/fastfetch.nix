@@ -16,7 +16,6 @@
   config = lib.mkIf config.fastfetch.enable {
     programs.fastfetch = {
       enable = true;
-      package = pkgs.fastfetch.minimal;
 
       settings = {
         logo = {

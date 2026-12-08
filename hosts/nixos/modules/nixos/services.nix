@@ -27,5 +27,6 @@
 
     qemuGuest.enable = true;
     spice-vdagentd.enable = true;
+    gvfs.enable = true;
   };
 }

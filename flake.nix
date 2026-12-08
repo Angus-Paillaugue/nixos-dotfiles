@@ -31,6 +31,7 @@
     };
     helium.url = "github:AlvaroParker/helium-nix";
     noctalia.url = "github:noctalia-dev/noctalia/cachix";
+    luciole.url = "github:noctalia-dev/luciole";
     serpantinum.url = "github:ilyamiro/serpantinum";
     noctalia-greeter = {
       url = "github:noctalia-dev/noctalia-greeter";

@@ -16,6 +16,7 @@
 
   # Modules
   zen.enable = true;
+  zed.enable = true;
   vscode = {
     enable = true;
     # Turns out, corporate Microsoft deems that developping on a remote machine (ssh) is only worhy of their proprietary vscode, pumped with telemetry. It's sad that we are reduced to this but also not surprising.
@@ -24,6 +25,7 @@
   kitty.enable = true;
   gh.enable = true;
   noctalia.enable = true;
+  luciole.enable = true;
   hyprland.enable = true;
   update.enable = true;
   syncthing.enable = true;

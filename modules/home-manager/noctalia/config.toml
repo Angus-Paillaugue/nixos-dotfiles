@@ -35,7 +35,7 @@ pure_black_dark = false # anchor dark surfaces to true black (OLED); applies to
 
 [theme.templates]
 enable_builtin_templates = true
-builtin_ids = ["btop", "gtk3", "gtk4", "hyprland", "kitty", "qt", "starship"]
+builtin_ids = ["btop", "gtk3", "gtk4", "hyprland", "kitty", "qt", "starship", "luciole"]
 enable_community_templates = true
 community_ids = [
   "zen-browser",

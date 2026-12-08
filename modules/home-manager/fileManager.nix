@@ -25,12 +25,16 @@
       settings = {
         browser = {
           always_show_status_bar = true;
+          chooser_hidden_last = true;
+          chooser_show_hidden = true;
           date_format = "friendly";
           disk_usage_limit = 10000;
           drop_action = "move";
           folder_size_limit = 10000;
+          hidden_last = true;
           remember_folder_views = true;
           show_hidden = true;
+          single_click_location_edit = true;
         };
       };
     };

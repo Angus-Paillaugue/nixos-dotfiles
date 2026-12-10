@@ -35,6 +35,7 @@
           remember_folder_views = true;
           show_hidden = true;
           single_click_location_edit = true;
+          view_mode = "grid";
         };
       };
     };
@@ -54,9 +55,10 @@
       };
     };
 
-    home.packages = with pkgs; lib.mkIf (config.file_manager == "nautilus") [
-      nautilus
-    ];
+    home.packages =
+      with pkgs;
+      lib.mkIf (config.file_manager == "nautilus") [
+        nautilus
+      ];
   };
-
 }

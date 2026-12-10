@@ -36,10 +36,7 @@
       extraConfig = /* lua */ ''
         local code_editor = "${
           if config.vscode.enable then
-            if config.vscode.flavor == "vscode" then
-              "${pkgs.vscode}/bin/code"
-            else
-              "${pkgs.unstablePkgs.vscodium.fhs}/bin/code"
+            if config.vscode.flavor == "vscode" then "${pkgs.vscode}/bin/code" else "${pkgs.unstablePkgs.vscodium.fhs}/bin/code"
           else if config.zed.enable then
             "${pkgs.zed-editor}/bin/zed"
           else

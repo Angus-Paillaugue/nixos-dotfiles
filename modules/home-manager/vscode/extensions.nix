@@ -7,56 +7,44 @@
 let
   extensions = with pkgs.vscode-extensions; [
     aaron-bond.better-comments
+    astro-build.astro-vscode
+    bierner.comment-tagged-templates
     bierner.github-markdown-preview
     bierner.markdown-checkbox
     bierner.markdown-emoji
     bierner.markdown-footnotes
     bierner.markdown-mermaid
     bierner.markdown-preview-github-styles
-    codezombiech.gitignore
-    editorconfig.editorconfig
-    esbenp.prettier-vscode
-    github.vscode-github-actions
-    github.vscode-pull-request-github
-    ibm.output-colorizer
-    jock.svg
-    mads-hartmann.bash-ide-vscode
-    mechatroner.rainbow-csv
-    ms-ceintl.vscode-language-pack-fr
-    nhoizey.gremlins
-    redhat.vscode-yaml
-    shd101wyy.markdown-preview-enhanced
-    streetsidesoftware.code-spell-checker
-    streetsidesoftware.code-spell-checker-french
-    tomoki1207.pdf
-    usernamehw.errorlens
-    yzhang.markdown-all-in-one
-    bierner.comment-tagged-templates
+    bradlc.vscode-tailwindcss
+    christian-kohler.npm-intellisense
     christian-kohler.path-intellisense
+    codezombiech.gitignore
+    cweijan.dbclient-jdbc
+    dbaeumer.vscode-eslint
+    denoland.vscode-deno
     docker.docker
     ecmel.vscode-html-css
+    editorconfig.editorconfig
+    esbenp.prettier-vscode
+    firefox-devtools.vscode-firefox-debug
+    formulahendry.auto-close-tag
+    formulahendry.auto-rename-tag
+    formulahendry.code-runner
+    github.vscode-github-actions
+    github.vscode-pull-request-github
     grapecity.gc-excelviewer
+    ibm.output-colorizer
+    jnoortheen.nix-ide
+    jock.svg
     kamikillerto.vscode-colorize
     lokalise.i18n-ally
+    mads-hartmann.bash-ide-vscode
+    mechatroner.rainbow-csv
     meganrogge.template-string-converter
     mikestead.dotenv
-    ms-vscode-remote.remote-ssh
-    ms-vscode-remote.remote-ssh-edit
-    ms-vscode-remote.vscode-remote-extensionpack
-    ms-vscode.cmake-tools
-    ms-vscode.makefile-tools
-    ms-vscode.remote-explorer
-    pranaygp.vscode-css-peek
-    redhat.java
-    redhat.vscode-xml
-    stylelint.vscode-stylelint
-    tamasfe.even-better-toml
-    vincaslt.highlight-matching-tag
-    vscjava.vscode-java-pack
-    wix.vscode-import-cost
-    yoavbls.pretty-ts-errors
-    jnoortheen.nix-ide
     ms-azuretools.vscode-containers
+    ms-azuretools.vscode-docker
+    ms-ceintl.vscode-language-pack-fr
     ms-python.debugpy
     ms-python.isort
     ms-python.python
@@ -67,23 +55,35 @@ let
     ms-toolsai.jupyter-renderers
     ms-toolsai.vscode-jupyter-cell-tags
     ms-toolsai.vscode-jupyter-slideshow
-    twxs.cmake
-    astro-build.astro-vscode
-    bradlc.vscode-tailwindcss
-    christian-kohler.npm-intellisense
-    cweijan.dbclient-jdbc
-    dbaeumer.vscode-eslint
-    denoland.vscode-deno
-    firefox-devtools.vscode-firefox-debug
-    formulahendry.auto-close-tag
-    formulahendry.auto-rename-tag
-    formulahendry.code-runner
-    ms-azuretools.vscode-docker
     ms-vscode-remote.remote-containers
+    ms-vscode-remote.remote-ssh
+    ms-vscode-remote.remote-ssh-edit
+    ms-vscode-remote.vscode-remote-extensionpack
+    ms-vscode.cmake-tools
     ms-vscode.live-server
+    ms-vscode.makefile-tools
+    ms-vscode.remote-explorer
+    nhoizey.gremlins
+    pranaygp.vscode-css-peek
+    redhat.java
+    redhat.vscode-xml
+    redhat.vscode-yaml
+    shd101wyy.markdown-preview-enhanced
+    streetsidesoftware.code-spell-checker
+    streetsidesoftware.code-spell-checker-french
+    stylelint.vscode-stylelint
     svelte.svelte-vscode
+    tamasfe.even-better-toml
     tekumara.typos-vscode
+    tomoki1207.pdf
+    twxs.cmake
+    usernamehw.errorlens
+    vincaslt.highlight-matching-tag
     vitest.explorer
+    vscjava.vscode-java-pack
+    wix.vscode-import-cost
+    yoavbls.pretty-ts-errors
+    yzhang.markdown-all-in-one
 
     (pkgs.vscode-utils.buildVscodeMarketplaceExtension {
       mktplcRef = {

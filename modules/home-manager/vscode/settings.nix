@@ -19,9 +19,6 @@ let
         "source.organizeImports.ruff" = "explicit";
       };
     };
-    "[scss]" = {
-      "editor.defaultFormatter" = "sibiraj-s.vscode-scss-formatter";
-    };
     "[svelte]" = {
       "editor.defaultFormatter" = "esbenp.prettier-vscode";
     };
@@ -241,9 +238,6 @@ let
     "workbench.tree.enableStickyScroll" = true;
     "workbench.tree.indent" = 12;
     "workbench.tree.renderIndentGuides" = "always";
-    "i18n-ally.ignoredLocales" = [
-
-    ];
     "html.hover.references" = false;
     "css.hover.references" = false;
     "explorer.fileNesting.patterns" = {
@@ -391,6 +385,8 @@ let
       dotenv = false;
     };
     "git.addAICoAuthor" = "off";
+    "remote.SSH.useLocalServer" = false;
+    "telemetry.telemetryLevel" = "off";
   };
 in
 {

@@ -52,6 +52,14 @@ let
       key = "ctrl+shift+right";
       command = "cursorWordPartRightSelect";
     }
+    {
+      key = "ctrl+alt+n";
+      command = "explorer.newFolder";
+    }
+    {
+      key = "ctrl+n";
+      command = "explorer.newFile";
+    }
   ];
 in
 {

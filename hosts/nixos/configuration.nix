@@ -43,6 +43,7 @@
       enable = true;
       libraries = with pkgs; [
         stdenv.cc.cc.lib
+        openssl.out
       ];
     };
     fish.enable = true;

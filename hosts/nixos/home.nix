@@ -19,7 +19,7 @@
   zed.enable = true;
   vscode = {
     enable = true;
-    # Turns out, corporate Microsoft deems that developping on a remote machine (ssh) is only worhy of their proprietary vscode, pumped with telemetry. It's sad that we are reduced to this but also not surprising.
+    # Turns out, corporate Microsoft deems that developing on a remote machine (ssh) is only worthy of their proprietary vscode, pumped with telemetry. It's sad that we are reduced to this but also not surprising.
     flavor = "vscode";
   };
   kitty.enable = true;

@@ -234,7 +234,7 @@ in
 
   sops = {
     secrets.cloudflare_api_token = {
-      sopsFile = ../../../../secrets/caddy-cloudflare.yaml;
+      sopsFile = ../../../../secrets/server/caddy-cloudflare.yml;
       format = "yaml";
       key = "cloudflare_api_token";
     };

@@ -57,6 +57,7 @@ in
     jq
     btop
     bun
+    ffmpeg
   ];
 
   programs = {

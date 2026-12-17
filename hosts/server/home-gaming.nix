@@ -21,6 +21,7 @@
     prismlauncher
     vlc
     heroic
+    handbrake
   ];
 
   programs.home-manager.enable = true;

@@ -71,6 +71,10 @@ in
 
   # Enable docker nvidia support
   dockerModule.with-nvidia = true;
+  virtualisation.docker.daemon.settings.data-root = "/mnt/storage/.docker";
+  systemd.services.docker = {
+    serviceConfig.RequiresMountsFor = "/mnt/storage/.docker";
+  };
 
   services.serverBackup = {
     enable = true;

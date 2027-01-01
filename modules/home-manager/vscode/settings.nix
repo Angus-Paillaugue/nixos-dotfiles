@@ -14,7 +14,6 @@ let
     "[python]" = {
       "editor.formatOnType" = true;
       "editor.defaultFormatter" = "ms-python.black-formatter";
-      "editor.formatOnSave" = true;
       "editor.codeActionsOnSave" = {
         "source.organizeImports.ruff" = "explicit";
       };
@@ -22,47 +21,66 @@ let
     "[svelte]" = {
       "editor.defaultFormatter" = "esbenp.prettier-vscode";
     };
-    "chat.editor.fontFamily" = font;
-    "chat.tips.enabled" = false;
+    "[shellscript]" = {
+      "editor.defaultFormatter" = "mads-hartmann.bash-ide-vscode";
+    };
+    "[yaml]" = {
+      "editor.defaultFormatter" = "redhat.vscode-yaml";
+    };
+    "[dockercompose]" = {
+      "editor.insertSpaces" = true;
+      "editor.tabSize" = 2;
+      "editor.autoIndent" = "advanced";
+      "editor.quickSuggestions" = {
+        other = true;
+        comments = false;
+        strings = true;
+      };
+      "editor.defaultFormatter" = "redhat.vscode-yaml";
+    };
+    "[nix]" = {
+      "editor.defaultFormatter" = "jnoortheen.nix-ide";
+    };
     "console-ninja.featureSet" = "Community";
     "cSpell.language" = "en,fr,en-GB,en-US,fr-FR";
-    "cSpell.userWords" = [
-      "dayjs"
-    ];
     "css.lint.unknownAtRules" = "ignore";
+
     "debug.console.fontFamily" = font;
-    "editor.accessibilitySupport" = "off";
-    "editor.codeActionsOnSave" = {
-    };
+    "errorLens.fontFamily" = font;
+    "notebook.output.fontFamily" = font;
+    "scm.inputFontFamily" = font;
+    "terminal.integrated.fontFamily" = font;
     "editor.codeLensFontFamily" = font;
+    "editor.fontFamily" = font;
+    "editor.inlayHints.fontFamily" = font;
+
+    "editor.fontSize" = 16;
+    "editor.fontLigatures" = true;
+    "editor.fontWeight" = "400";
+    "editor.tabSize" = 2;
+    "editor.wordWrap" = "on";
+
+    "editor.accessibilitySupport" = "off";
     "editor.cursorBlinking" = "smooth";
     "editor.cursorSmoothCaretAnimation" = "on";
     "editor.cursorWidth" = 2;
     "editor.defaultFormatter" = "esbenp.prettier-vscode";
-    "editor.fontFamily" = font;
-    "editor.fontLigatures" = true;
-    "editor.fontWeight" = "400";
-    "editor.formatOnPaste" = true;
-    "github.copilot.editor.enableCodeActions" = false;
+    "editor.formatOnPaste" = false;
     "editor.formatOnSave" = true;
     "editor.formatOnSaveMode" = "modifications";
     "editor.glyphMargin" = false;
     "editor.guides.bracketPairs" = "active";
     "editor.guides.indentation" = true;
-    "editor.inlayHints.fontFamily" = font;
     "editor.minimap.maxColumn" = 1;
     "editor.minimap.renderCharacters" = false;
     "editor.mouseWheelZoom" = false;
     "editor.occurrencesHighlight" = "off";
     "editor.smoothScrolling" = true;
     "editor.stickyScroll.enabled" = true;
-    "editor.tabSize" = 2;
-    "editor.wordWrap" = "on";
     "errorLens.enabledDiagnosticLevels" = [
       "error"
       "warning"
     ];
-    "errorLens.fontFamily" = font;
     "explorer.compactFolders" = false;
     "explorer.confirmDelete" = false;
     "explorer.confirmDragAndDrop" = false;
@@ -101,12 +119,8 @@ let
       jupyter-notebook = "left";
     };
     "notebook.compactView" = false;
-    "notebook.formatOnSave.enabled" = true;
-    "notebook.output.fontFamily" = font;
     "prettier.requireConfig" = true;
     "prettier.singleQuote" = true;
-    "redhat.telemetry.enabled" = false;
-    "scm.inputFontFamily" = font;
     "security.workspace.trust.untrustedFiles" = "open";
     "svelte.enable-ts-plugin" = true;
     "svelte.plugin.svelte.format.config.singleQuote" = true;
@@ -129,7 +143,6 @@ let
     };
     "terminal.integrated.env.windows" = {
     };
-    "terminal.integrated.fontFamily" = font;
     "terminal.integrated.fontSize" = 16;
     "terminal.integrated.ignoreBracketedPasteMode" = true;
     "terminal.integrated.profiles.linux" = {
@@ -151,83 +164,6 @@ let
     "window.enableMenuBarMnemonics" = false;
     "window.restoreWindows" = "preserve";
     "workbench.activityBar.location" = "top";
-    # "workbench.colorCustomizations" = {
-    #   "[Atom One Dark]" = {
-    #     "activityBarBadge.background" = "#ff3c00";
-    #     "badge.background" = "#ff3c00b9";
-    #     "button.background" = "#ff3c00b9";
-    #     "button.hoverBackground" = "#ff3c00";
-    #     "dropdown.border" = "#ff3c00";
-    #     "editor.selectionBackground" = "#4d4d4d";
-    #     "editorCursor.foreground" = "#ff3c00b9";
-    #     "extensionButton.background" = "#ff3c00";
-    #     "extensionButton.hoverBackground" = "#ff3c00b9";
-    #     focusBorder = "#ff3c00b9";
-    #     "progressBar.background" = "#ff3c00";
-    #     "statusBarItem.remoteBackground" = "#ff3c00b9";
-    #     "statusBarItem.remoteHoverBackground" = "#ff3c00";
-    #   };
-    #   "[Nord Aurora Darker]" = {
-    #     "activityBarBadge.background" = "#88C0D0";
-    #     "badge.background" = "#88C0D0b9";
-    #     "button.background" = "#88C0D0b9";
-    #     "button.hoverBackground" = "#88C0D0";
-    #     "dropdown.border" = "#88C0D0";
-    #     "editorBracketHighlight.foreground1" = "#5E81AC";
-    #     "editorBracketHighlight.foreground2" = "#EBCB8B";
-    #     "editorBracketHighlight.foreground3" = "#D08770";
-    #     "editorBracketHighlight.foreground4" = "#B48EAD";
-    #     "editorBracketHighlight.foreground5" = "#A3BE8C";
-    #     "editorBracketHighlight.foreground6" = "#BF616A";
-    #     "editorBracketPairGuide.activeBackground1" = "#5E81AC9E";
-    #     "editorBracketPairGuide.activeBackground2" = "#EBCB8B64";
-    #     "editorBracketPairGuide.activeBackground3" = "#D0877064";
-    #     "editorBracketPairGuide.activeBackground4" = "#B48EAD64";
-    #     "editorBracketPairGuide.activeBackground5" = "#A3BE8C64";
-    #     "editorBracketPairGuide.activeBackground6" = "#BF616A64";
-    #     "editorCursor.foreground" = "#88C0D0b9";
-    #     "extensionButton.background" = "#88C0D0";
-    #     "extensionButton.hoverBackground" = "#88C0D0b9";
-    #     focusBorder = "#88C0D0b9";
-    #     "progressBar.background" = "#88C0D0";
-    #     "statusBarItem.remoteBackground" = "#88C0D0b9";
-    #     "statusBarItem.remoteHoverBackground" = "#88C0D0";
-    #     "terminal.ansiBlack" = "#3B4252";
-    #     "terminal.ansiBlue" = "#81A1C1";
-    #     "terminal.ansiBrightBlack" = "#4C566A";
-    #     "terminal.ansiBrightBlue" = "#81A1C1";
-    #     "terminal.ansiBrightCyan" = "#8FBCBB";
-    #     "terminal.ansiBrightGreen" = "#A3BE8C";
-    #     "terminal.ansiBrightMagenta" = "#B48EAD";
-    #     "terminal.ansiBrightRed" = "#BF616A";
-    #     "terminal.ansiBrightWhite" = "#ECEFF4";
-    #     "terminal.ansiBrightYellow" = "#EBCB8B";
-    #     "terminal.ansiCyan" = "#88C0D0";
-    #     "terminal.ansiGreen" = "#A3BE8C";
-    #     "terminal.ansiMagenta" = "#B48EAD";
-    #     "terminal.ansiRed" = "#BF616A";
-    #     "terminal.ansiWhite" = "#E5E9F0";
-    #     "terminal.ansiYellow" = "#EBCB8B";
-    #     "terminal.background" = "#2E3440";
-    #     "terminal.foreground" = "#D8DEE9";
-    #     "tree.indentGuidesStroke" = "#4C566A";
-    #   };
-    #   "[Gruvbox Minor Dark Medium]" = {
-    #     "editorBracketHighlight.foreground1" = "#fb4934";
-    #     "editorBracketHighlight.foreground2" = "#b8bb26";
-    #     "editorBracketHighlight.foreground3" = "#fabd2f";
-    #     "editorBracketHighlight.foreground4" = "#83a598";
-    #     "editorBracketHighlight.foreground5" = "#d3869b";
-    #     "editorBracketHighlight.foreground6" = "#8ec07c";
-    #     "editorBracketPairGuide.activeBackground1" = "#fb493464";
-    #     "editorBracketPairGuide.activeBackground2" = "#b8bb2664";
-    #     "editorBracketPairGuide.activeBackground3" = "#fabd2f64";
-    #     "editorBracketPairGuide.activeBackground4" = "#83a59864";
-    #     "editorBracketPairGuide.activeBackground5" = "#d3869b64";
-    #     "editorBracketPairGuide.activeBackground6" = "#8ec07c64";
-    #     "tree.indentGuidesStroke" = "#665c54";
-    #   };
-    # };
     "workbench.editor.closeEmptyGroups" = false;
     "workbench.editor.labelFormat" = "short";
     "workbench.editor.untitled.labelFormat" = "name";
@@ -292,45 +228,9 @@ let
       }
     ];
     "database-client.autoSync" = true;
-    # "[sql]" = {
-    #   "editor.defaultFormatter" = "cweijan.vscode-mysql-client2";
-    #   "editor.formatOnPaste" = true;
-    #   "editor.formatOnSave" = true;
-    # };
     "markdown.extension.tableFormatter.normalizeIndentation" = true;
     "terminal.integrated.stickyScroll.enabled" = false;
-    "editor.fontSize" = 16;
     "terminal.integrated.sendKeybindingsToShell" = false;
-    "github.copilot.nextEditSuggestions.enabled" = false;
-    "[shellscript]" = {
-      "editor.defaultFormatter" = "mads-hartmann.bash-ide-vscode";
-    };
-    # "chat.instructionsFilesLocations" = {
-    #   ".github/instructions" = true;
-    #   ".claude/rules" = true;
-    #   "~/.copilot/instructions" = true;
-    #   "~/.claude/rules" = true;
-    #   "/tmp/postman-collections-post-response.instructions.md" = true;
-    #   "/tmp/postman-collections-pre-request.instructions.md" = true;
-    #   "/tmp/postman-folder-post-response.instructions.md" = true;
-    #   "/tmp/postman-folder-pre-request.instructions.md" = true;
-    #   "/tmp/postman-http-request-post-response.instructions.md" = true;
-    #   "/tmp/postman-http-request-pre-request.instructions.md" = true;
-    # };
-    "[yaml]" = {
-      "editor.defaultFormatter" = "redhat.vscode-yaml";
-    };
-    "[dockercompose]" = {
-      "editor.insertSpaces" = true;
-      "editor.tabSize" = 2;
-      "editor.autoIndent" = "advanced";
-      "editor.quickSuggestions" = {
-        other = true;
-        comments = false;
-        strings = true;
-      };
-      "editor.defaultFormatter" = "redhat.vscode-yaml";
-    };
     "[github-actions-workflow]" = {
       "editor.defaultFormatter" = "redhat.vscode-yaml";
     };
@@ -338,11 +238,7 @@ let
     "postman.mcp.notifications.postmanMCP" = false;
     "window.newWindowProfile" = "Default";
     "window.dialogStyle" = "custom";
-    "[nix]" = {
-      "editor.defaultFormatter" = "jnoortheen.nix-ide";
-    };
     "workbench.colorTheme" = "NoctaliaTheme";
-    "chat.mcp.gallery.enabled" = true;
     "files.watcherExclude" = {
       "**/.bloop" = true;
       "**/.metals" = true;
@@ -350,7 +246,6 @@ let
     "terminal.integrated.enableImages" = true;
     "docker.extension.enableComposeLanguageServer" = false;
     "js/ts.updateImportsOnFileMove.enabled" = "never";
-    "chat.viewSessions.orientation" = "stacked";
     "json.schemaDownload.trustedDomains" = {
       "https://developer.microsoft.com/json-schemas/" = true;
       "https://inlang.com" = true;
@@ -367,26 +262,15 @@ let
     "debug.javascript.autoAttachFilter" = "smart";
     "git.blame.editorDecoration.enabled" = false;
     "testing.coverageToolbarEnabled" = true;
-    "chat.tools.urls.autoApprove" = {
-      "https://code.visualstudio.com" = true;
-      "https://github.com/microsoft/vscode/wiki/*" = true;
-      "https://bun.sh" = {
-        approveRequest = false;
-        approveResponse = true;
-      };
-    };
+    "chat.disableAIFeatures" = true;
     "dart.flutterSdkPath" = "/home/angus/flutter";
     "python.analysis.typeCheckingMode" = "standard";
-    "github.copilot.enable" = {
-      "*" = true;
-      plaintext = false;
-      markdown = false;
-      scminput = false;
-      dotenv = false;
-    };
     "git.addAICoAuthor" = "off";
     "remote.SSH.useLocalServer" = false;
+
     "telemetry.telemetryLevel" = "off";
+    "telemetry.feedback.enabled" = false;
+    "redhat.telemetry.enabled" = false;
   };
 in
 {

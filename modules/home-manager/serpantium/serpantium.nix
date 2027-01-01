@@ -210,7 +210,6 @@
           dnd = false;
           position = "top right";
           sound = true;
-          soundFile = "/nix/store/wfn9jgy6zj7v5dcjl6xf9rdwc0f7zary-serpantinum-2.7.1/share/serpantinum/assets/sounds/notifications/WakeUp.mp3";
           defaultStyle = "material";
           updateStyle = "material";
           screenshotStyle = "material";

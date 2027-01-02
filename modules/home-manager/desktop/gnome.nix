@@ -18,12 +18,12 @@
         # cheese      # photo booth
         # eog         # image viewer
         epiphany # web browser
-        evince      # document viewer
+        evince # document viewer
         # file-roller # archive manager
         geary # email client
         # seahorse # password manager
         # simple-scan # document scanner
-        totem       # video player
+        totem # video player
         yelp # help viewer
 
         gnome-calculator

@@ -4,15 +4,15 @@ let
   settings = {
     "[css]".editor.defaultFormatter = "vscode.css-language-features";
     "[dockercompose]".editor = {
-        autoIndent = "advanced";
-        defaultFormatter = "redhat.vscode-yaml";
-        insertSpaces = true;
-        quickSuggestions = {
-          comments = false;
-          other = true;
-          strings = true;
-        };
-        tabSize = 2;
+      autoIndent = "advanced";
+      defaultFormatter = "redhat.vscode-yaml";
+      insertSpaces = true;
+      quickSuggestions = {
+        comments = false;
+        other = true;
+        strings = true;
+      };
+      tabSize = 2;
     };
     "[github-actions-workflow]".editor.defaultFormatter = "redhat.vscode-yaml";
     "[java]".editor.defaultFormatter = "redhat.java";
@@ -20,9 +20,9 @@ let
     "[markdown]".editor.defaultFormatter = "yzhang.markdown-all-in-one";
     "[nix]".editor.defaultFormatter = "jnoortheen.nix-ide";
     "[python]".editor = {
-        codeActionsOnSave.source.organizeImports.ruff = "explicit";
-        defaultFormatter = "ms-python.black-formatter";
-        formatOnType = true;
+      codeActionsOnSave.source.organizeImports.ruff = "explicit";
+      defaultFormatter = "ms-python.black-formatter";
+      formatOnType = true;
     };
     "[shellscript]".editor.defaultFormatter = "mads-hartmann.bash-ide-vscode";
     "[svelte]".editor.defaultFormatter = "esbenp.prettier-vscode";

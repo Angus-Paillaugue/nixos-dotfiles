@@ -34,19 +34,20 @@
             center = [
               "sysmon"
               "timedate"
+              "bat"
               "info"
             ];
             right = [
               "tray"
-              "kb"
+              "privacy"
               "vol"
-              "wifi"
               "bt"
-              "bat"
+              "kb"
+              "wifi"
             ];
           };
           opacity = 100;
-          position = "top";
+          position = "left";
           style = "fill";
           time = {
             format = "HH:mm:ss";
@@ -56,22 +57,32 @@
           workspacesStyle = "pills";
           mediaStyle = "classic";
           trayStyle = "default";
-          timeStyle = "material";
+          timeStyle = "pill";
           weatherStyle = "default";
           sysmonStyle = "wave";
           kbStyle = "button";
-          wifiStyle = "button";
-          btStyle = "button";
-          volStyle = "button";
+          wifiStyle = "text";
+          btStyle = "text";
+          volStyle = "wave";
           micStyle = "button";
-          batStyle = "classic";
+          batStyle = "minimal";
           workspaceCount = 5;
-          hideEmptyWorkspaces = true;
+          hideEmptyWorkspaces = false;
           groupColors = {
           };
           distinctPills = false;
+          sysmonStats = {
+            "0" = "cpu";
+            "1" = "ram";
+          };
           sysmonLineThickness = 2;
-          timeShowDate = false;
+          timeShowDate = true;
+          btAccent = "mauve";
+          centerByEdges = true;
+          btShowIcon = true;
+          btShowName = false;
+          wifiShowName = false;
+          privacyStyle = "button";
         };
         display = {
           monitors = {
@@ -81,6 +92,7 @@
             };
             HDMI-A-1 = {
               enabled = false;
+              temperature = 40;
             };
           };
         };
@@ -205,6 +217,7 @@
         inputs = {
         };
         launcher = {
+          position = "left";
         };
         notifications = {
           dnd = false;

@@ -1003,6 +1003,9 @@ type = "battery"
 hide_when_no_connected_device = true
 type = "bluetooth"
 
+[widget.bluetooth.actions]
+right = "none"
+
 [widget.clock]
 font_weight = 700
 format = "{:%H:%M} • {:%d %b}"

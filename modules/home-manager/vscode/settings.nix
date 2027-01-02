@@ -41,6 +41,9 @@ let
     "[nix]" = {
       "editor.defaultFormatter" = "jnoortheen.nix-ide";
     };
+    "[toml]" = {
+      "editor.defaultFormatter" = "tamasfe.even-better-toml";
+    };
     "console-ninja.featureSet" = "Community";
     "cSpell.language" = "en,fr,en-GB,en-US,fr-FR";
     "css.lint.unknownAtRules" = "ignore";

@@ -32,15 +32,10 @@ let
     ) (lib.mapAttrsToList (name: _: source + "/${name}") (builtins.readDir source));
 
   anyUserEnables =
-    option:
-    config:
-    lib.any
-      (userConfig: lib.attrByPath option false userConfig)
-      (builtins.attrValues config.home-manager.users);
+    option: config:
+    lib.any (userConfig: lib.attrByPath option false userConfig) (builtins.attrValues config.home-manager.users);
 in
 {
   inherit listNixRecursively listNix anyUserEnables;
 }
-// builtins.foldl' (
-  functions: file: functions // import file { inherit inputs lib; }
-) { } libraryFiles
+// builtins.foldl' (functions: file: functions // import file { inherit inputs lib; }) { } libraryFiles

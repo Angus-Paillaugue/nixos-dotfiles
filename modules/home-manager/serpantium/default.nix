@@ -321,7 +321,7 @@
     programs.umbriel.settings.keybinds =
       let
         cli = "spawn serpantium ";
-        msg = cli+"msg ";
+        msg = cli + "msg ";
       in
       lib.mkIf config.umbriel.enable {
         "Mod" = msg + " toggle launcher";

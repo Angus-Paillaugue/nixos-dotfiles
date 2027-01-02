@@ -1722,7 +1722,7 @@
     "editor.findMatchBackground": "{{colors.tertiary.default.hex}}80",
     "editor.findMatchHighlightBackground": "{{colors.tertiary.default.hex}}60",
     "editor.findRangeHighlightBackground": "{{colors.surface_variant.default.hex}}",
-    "editor.foldBackground": "{{colors.primary.default.hex}}4d",
+    "editor.foldBackground": "{{colors.primary.default.hex}}14",
     "editor.foreground": "{{colors.on_background.default.hex}}",
     "editor.hoverHighlightBackground": "{{colors.surface_variant.default.hex}}50",
     "editor.inactiveSelectionBackground": "{{colors.surface_variant.default.hex}}",

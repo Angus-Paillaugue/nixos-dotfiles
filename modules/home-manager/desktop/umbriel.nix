@@ -13,10 +13,7 @@
       enable = true;
       settings = {
         include.optional.files =
-          if config.noctalia.enable then
-            [ "${config.home.homeDirectory}/.config/umbriel/noctalia.toml" ]
-          else
-            [ ];
+          if config.noctalia.enable then [ "${config.home.homeDirectory}/.config/umbriel/noctalia.toml" ] else [ ];
 
         general = {
           autostart = if config.noctalia.enable then [ "noctalia" ] else [ ];

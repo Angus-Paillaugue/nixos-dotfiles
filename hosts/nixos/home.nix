@@ -33,7 +33,6 @@
   starship.enable = true;
   fastfetch.enable = true;
   helium.enable = true;
-  winc.enable = false;
   obsidian.enable = true;
   backup = {
     enable = true;

@@ -12,14 +12,14 @@
       };
     };
 
-    # Enable the GNOME Desktop Environment.
-    desktopManager.gnome.enable = true;
     # Enable CUPS to print documents.
     printing.enable = true;
     pipewire = {
       enable = true;
-      alsa.enable = true;
-      alsa.support32Bit = true;
+      alsa = {
+        enable = true;
+        support32Bit = true;
+      };
       pulse.enable = true;
     };
     # Enable sound with pipewire.

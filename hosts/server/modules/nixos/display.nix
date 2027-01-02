@@ -14,6 +14,7 @@
   };
 
   greeter.gdm.enable = true;
+  gnome.enable = true;
 
   services = {
     xserver = {
@@ -28,11 +29,6 @@
     displayManager.autoLogin = lib.mkDefault {
       enable = true;
       user = "gaming";
-    };
-    desktopManager.gnome.enable = true;
-    gnome = {
-      core-developer-tools.enable = false;
-      games.enable = false;
     };
   };
 }

@@ -19,5 +19,12 @@
     less
     gnupg
     lsof
+
+    # Utility
+    gnome-disk-utility
+    gnome-calendar
+    eog
+    seahorse
+    simple-scan
   ];
 }

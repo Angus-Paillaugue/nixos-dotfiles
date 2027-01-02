@@ -15,6 +15,8 @@
   ];
 
   # Modules
+  umbriel.enable = true;
+  noctalia.enable = true;
   zen.enable = true;
   zed.enable = true;
   vscode = {
@@ -24,9 +26,7 @@
   };
   kitty.enable = true;
   gh.enable = true;
-  noctalia.enable = true;
   file_manager = "luciole";
-  hyprland.enable = true;
   update.enable = true;
   syncthing.enable = true;
   direnv.enable = true;

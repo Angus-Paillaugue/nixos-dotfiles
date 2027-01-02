@@ -34,11 +34,6 @@
   };
 
   programs = {
-    hyprland = {
-      enable = true;
-      package = pkgs.unstablePkgs.hyprland;
-      portalPackage = pkgs.unstablePkgs.xdg-desktop-portal-hyprland;
-    };
     nix-ld = {
       enable = true;
       libraries = with pkgs; [

@@ -317,5 +317,39 @@
         };
       };
     };
+
+    programs.umbriel.settings.keybinds =
+      let
+        cli = "spawn serpantium ";
+        msg = cli+"msg ";
+      in
+      lib.mkIf config.umbriel.enable {
+        "Mod" = msg + " toggle launcher";
+        "Mod+comma" = msg + " toggle settings";
+        "Mod+I" = msg + " toggle settings";
+        "XF86AudioRaiseVolume" = {
+          action = cli + " volume raise";
+          allow_when_locked = true;
+        };
+        "XF86AudioLowerVolume" = {
+          action = cli + " volume lower";
+          allow_when_locked = true;
+        };
+        "XF86AudioMute" = {
+          action = cli + " volume mute-toggle";
+          allow_when_locked = true;
+        };
+        "XF86MonBrightnessUp" = {
+          action = cli + " brightness raise";
+          allow_when_locked = true;
+        };
+        "XF86MonBrightnessDown" = {
+          action = cli + " brightness lower";
+          allow_when_locked = true;
+        };
+        "Mod+L" = cli + "lock";
+        "Mod+V" = msg + "toggle clipboard";
+        "Print" = cli + "screenshot";
+      };
   };
 }

@@ -194,7 +194,13 @@ let
     };
     python.analysis.typeCheckingMode = "standard";
     redhat.telemetry.enabled = false;
-    remote.SSH.useLocalServer = false;
+    remote = {
+      autoForwardPorts = false;
+      SSH ={
+        useLocalServer = false;
+        remotePlatform.server = "linux";
+      };
+    };
     scm.inputFontFamily = font;
     security.workspace.trust.untrustedFiles = "open";
     svelte = {

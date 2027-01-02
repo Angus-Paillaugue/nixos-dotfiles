@@ -28,11 +28,6 @@ in
       default = false;
       description = "Enable Umbriel";
     };
-    gnome.enable = lib.mkOption {
-      type = lib.types.bool;
-      default = false;
-      description = "Enable GNOME";
-    };
     desktop.apps = {
       codeEditor = lib.mkOption {
         visible = false;

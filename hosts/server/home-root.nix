@@ -21,11 +21,11 @@
 
   programs.git = {
     enable = true;
-    settings.user = {
-      name = "Angus-Paillaugue";
-      email = "angus@paillaugue.fr";
-    };
     settings = {
+      user = {
+        name = "Angus-Paillaugue";
+        email = "angus@paillaugue.fr";
+      };
       init.defaultBranch = "main";
     };
   };
